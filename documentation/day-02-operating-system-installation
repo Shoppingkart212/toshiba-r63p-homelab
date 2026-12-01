@@ -1,0 +1,96 @@
+# Toshiba dynabook R63/P Homelab — Day 2
+
+**Project:** Personal IT Homelab  
+**Device:** Toshiba dynabook R63/P  
+**Date:** December 2, 2026  
+**Phase:** Ubuntu Server Installation Preparation  
+**Status:** Not Started
+
+---
+
+## 1. Objective
+
+Prepare the Toshiba dynabook R63/P for Ubuntu Server installation.
+
+The goal is to transition from Windows 10 Pro to a Linux-based server environment for developing practical skills in Linux system administration, networking, server management, and IT troubleshooting.
+
+## 2. Installation Requirements
+
+| Requirement | Specification | Status |
+|---|---|---|
+| Operating System | Ubuntu Server 26.04.1 LTS | Pending |
+| USB Preparation Tool | Rufus | Pending |
+| USB Installer | Bootable USB | Pending |
+| Network Connection | Ethernet | Available |
+| Remote Access | OpenSSH | Pending |
+| Installation Target | Toshiba 128 GB SSD | Pending |
+
+## 3. Preparation Checklist
+
+- [ ] Download Ubuntu Server ISO.
+- [ ] Download Rufus.
+- [ ] Prepare USB flash drive.
+- [ ] Create bootable Ubuntu installer.
+- [ ] Verify USB boot capability.
+- [ ] Access BIOS boot menu.
+- [ ] Configure USB boot priority.
+- [ ] Begin Ubuntu Server installation.
+
+## 4. Installation Configuration
+
+Planned configuration:
+
+| Setting | Planned Configuration |
+|---|---|
+| Operating System | Ubuntu Server |
+| Installation Disk | 128 GB SSD |
+| Network | Ethernet |
+| Server Hostname | toshiba-homelab |
+| User Account | To be configured |
+| SSH | OpenSSH |
+| Storage | Entire disk (clean installation planned) |
+
+## 5. Current Progress
+
+| Task | Result |
+|---|---|
+| Ubuntu ISO Download | Not Started |
+| Rufus Download | Not Started |
+| Bootable USB Creation | Not Started |
+| USB Boot Test | Not Started |
+| Ubuntu Server Installation | Not Started |
+
+**Completed Tasks:** None.
+
+**Pending Tasks:** All installation preparation and installation activities.
+
+## 6. Expected Learning Outcomes
+
+- Understanding Linux installation media.
+- Creating bootable USB installation drives.
+- Understanding BIOS and UEFI boot configuration.
+- Installing Ubuntu Server.
+- Configuring a Linux server.
+- Preparing for remote SSH administration.
+
+## 7. Next Steps — Day 2 Continuation
+
+1. Download Ubuntu Server ISO.
+2. Download Rufus.
+3. Prepare a USB flash drive.
+4. Create the bootable installer.
+5. Boot the Toshiba laptop using USB.
+6. Install Ubuntu Server.
+7. Configure the initial server environment.
+
+## 8. Day 2 Conclusion
+
+Day 2 documentation and installation planning have been prepared.
+
+No installation activities have been completed yet. The Toshiba dynabook R63/P remains on Windows 10 Pro and is awaiting Ubuntu Server installation preparation.
+
+The next activity is downloading the Ubuntu Server ISO and Rufus.
+
+---
+
+*Documentation maintained as part of my personal IT Homelab project for practical learning and career development.*
