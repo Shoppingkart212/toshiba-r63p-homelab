@@ -1,0 +1,126 @@
+Project information
+
+Project: Personal IT Homelab
+Device: Toshiba dynabook r63/P
+Model Identifier: PT253N
+Phase: Hardware Verification and Preparation
+Date: December 1, 2026
+Status: Hardware Verification Completed
+
+
+1. Project Overview
+The goal of this project is to convert an old Toshiba dynabook R63/P Laptop into a 
+personal Homelab for practical IT training and career development.
+
+This homelab will be used to develop hands-on skills in:
+
+Linux system administration
+Networking and TCP/IP fundamentals
+Remote server administration using SSH
+Docker and container management
+Basic server security
+System monitoring and troubleshooting
+Backup and recovery procedures
+
+The long-term goal is to build practical experience and a technical portfolio 
+for entry-level IT position such as IT support, Help Desk Technician, Network
+Technician, and Junior System Administrator.
+
+2. Hardware Invetory
+The laptop's hardware specification were checked and recorded.
+  
+Device: Toshiba dynabook R63/P
+Model: PT253N
+Processor: Intel Core i5-5200U
+CPU cores 2 Cores / 4 Threads
+Base Frequency 2.20 Ghz
+Memory: 8 GB DDR3
+RAM Configuration: 1 x 8 GB
+Memory Speed: 1600 MHz
+Storage: Toshiba THNSNJ128GMCU SSD
+advertised SSD Capacity: 128 GB
+Usable SSD Capacity: 119.24 GB
+Operating System: Windows 10 Pro 22H2
+OS build: 19045
+System Type: 64-bit
+BIOS Mode: UEFI
+BIOS Version: 6.10
+
+
+3. SSD Health Assessment
+The SSD was Checked using CrystalDiskInfo and Windows PowerShell.
+
+CrystalDiskInfo Results
+SSD Model
+Toshiba THNSNJ128GMCU
+
+Health Status
+Good
+
+Health Percentage
+89%
+
+Temperature
+43°C
+
+Power-On Hours
+9,049 hours
+
+PowerShell Verification
+Command used:
+Get-PhysicalDisk | Format-Table FriendlyName, MediaType, Size, HealthStatus
+
+  Reported health status: Healthy
+  The SSD appears suitable for the planned homelab based on the available health indicators. However,
+  drive health indicators do not guarantee that a drive will never fail. Important data should always be backed up.
+
+
+4. Battery Health Assessment
+A windows battery report was generated using:
+  powercfg /batteryreport
+
+Design Capacity
+53,960 mWh
+
+Full Charge Capacity
+33,668 mWh
+
+Estimated Battery Health
+62.4%
+
+Estimated Capacity Degradation
+37.6%
+
+Battery health calculation:
+(33,668 / 53,960) × 100 = 62.4%
+
+  The battery has lost approximately 37.6% of its original capacity. The laptop can still be used for the homelab,
+  but the AC adapter is recommended for continuous server operation.
+
+
+
+5. Network Connectivity Test
+The laptop's network connectivity was checked.
+
+Ethernet
+Working
+
+Wi-Fi
+Working
+
+Internet Connection
+Working
+
+  Ethernet will be the primary network connection for the server. Wi-Fi will remain available for backup connectivity
+  and troubleshooting.
+
+  The following commands can be used for further network diagnostics:
+  ipconfig /all
+  ping 8.8.8.8
+  ping google.com
+  tracert google.com
+
+
+
+
+
