@@ -120,6 +120,38 @@ Working
   ping google.com
   tracert google.com
 
+## Initial System Assessment
+Based on the hardware verification, the Toshiba dynabook R63/P is a suitable starting point for a lightweight personal
+homelab.
+
+Its intel Core i5-5200U processor, 8GB RAM , and SSD provide a reasonable foundation for learning Linux and basic server
+administration.
+
+The 128 GB SSD provides limited storage capacity, so the initial homelab will focus on lightweight services and command-line
+administration.
+
+## Next step — Day 2
+The next phase will focus on installing and configuring Ubuntu Server as per planned activities:
+Downloading ubuntu server iso
+download and prepare rufus.
+create a bootable USB installer.
+configure BIOS boot option.
+install ubuntu server
+Configure hostname and user account.
+configure network settings
+update system packages
+verify SSH connectivity.
+
+
+## Day-01-Conclusion
+Day 1 successfully completed the hardware identification, system verification, SSD health inspection, 
+and network connectivity tests.
+
+The Toshiba dynabook R63/P is ready to proceed to the operating system installation phase.
+
+Current Status: Hardware verification completed. Ubuntu Server installation preparation is the next task.
+
+
 
 
 
