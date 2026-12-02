@@ -12,3 +12,35 @@
 Prepare the Toshiba dynabook R63/P for Ubuntu Server installation.
 The goal is to transition from Windows 10 Pro to a Linux-based server environment for developing practical skills in Linux system administration, networking, server management, and IT troubleshooting.
 
+## 2. Installation activities
+- Downloaded Ubuntu Server ISO.
+- downloaded and installed Rufus.
+- Created a bootable USB drive.
+- booted the toshiba laptop using USB.
+- installed Ubuntu Server.
+- Created an admin account.
+- installed OpenSSH Server.
+- Updated system packages.
+
+## 3. Network Configuration
+- Network connection: Ethernet
+- IP configuration: DCPH
+- Hostname: Verified
+- IP address: Verified
+- SSH service: Active
+
+## 4. Remote Access  Configuration
+Successfully connected to Ubuntu server remotely using SSH from a windows 11 computer (My main computer)
+
+command used:
+ssh [username]@[server-ip]
+
+## 5. Verification
+The ubuntu server installation were successful, Activated SSH Service, connect windows to ubuntu ssh remotely were successful
+
+## 6. Skills practice
+the skills i learned were the basic ones, like installing an OS, creating a bootable usb, linux server initialzation, some basic network configuration
+and SSH remote admin.
+
+## 7. Next step
+My next step will be practicing basic linux command, learn linux file and directory management.
