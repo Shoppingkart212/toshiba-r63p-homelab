@@ -1,1 +1,88 @@
+# Day 3 – Epson L3110 Network Printer Setup
 
+## Project Overview
+
+Configured the Toshiba dynabook R63/P running Ubuntu Server as a network print server using CUPS (Common UNIX Printing System).
+
+The goal is to connect the Epson L3110 printer through USB to Ubuntu Server and make it accessible to other computers on the local network.
+
+## Hardware and Software
+
+- **Server:** Toshiba dynabook R63/P
+- **Operating System:** Ubuntu Server 26.04.1 LTS
+- **Printer:** Epson L3110 Series
+- **Printer Connection:** USB
+- **Print Service:** CUPS
+- **Remote Management:** CUPS Web Interface through SSH tunneling
+- **Client PC:** Windows 11
+
+## Tasks and Progress
+
+- [x] Install CUPS
+- [x] Install Epson printer driver package (`printer-driver-escpr`)
+- [x] Connect Epson L3110 through USB
+- [x] Detect printer using USB device identification
+- [x] Enable and start CUPS service
+- [x] Access CUPS Web Interface remotely through SSH tunneling
+- [x] Add Ubuntu user to the `lpadmin` group
+- [x] Successfully access CUPS Administration
+- [x] Add Epson L3110 to CUPS
+- [x] Enable printer sharing
+- [x] Verify printer status as Idle and Enabled
+- [x] Print a test page successfully
+- [x] Connect Windows 11 client to the shared printer
+- [x] Verify network printing from Windows
+
+## Printer Configuration
+
+| Setting        | Value              |
+| -------------- | ------------------ |
+| Printer Name   | EPSON_L3110_Series |
+| Printer Model  | Epson L3110 Series |
+| Connection     | USB                |
+| USB Device     | 04b8:1142          |
+| Sharing        | Enabled            |
+| Printer Status | Idle               |
+| Printer State  | Enabled            |
+
+## Remote Printer Management
+
+Accessed the CUPS administration interface from Windows using an SSH tunnel.
+
+This allows remote printer administration without exposing the CUPS administration port directly to the local network.
+
+## Troubleshooting and Learning
+
+During setup, encountered a PPD-related error while attempting to register the printer manually.
+
+Learned the following:
+
+- Installing and managing CUPS.
+- Identifying USB-connected printers using `lsusb`.
+- Checking available printer drivers using `lpinfo`.
+- Managing Linux user permissions with `usermod`.
+- Accessing CUPS remotely through SSH tunneling.
+- Adding and sharing a printer through the CUPS web interface.
+- Understanding printer states such as Idle and Enabled.
+
+## Commands Used
+
+| Command                            | Description                               |
+| ---------------------------------- | ----------------------------------------- |
+| `sudo apt install cups`            | Installs CUPS                             |
+| `sudo systemctl enable --now cups` | Enables and starts CUPS                   |
+| `lsusb`                            | Lists connected USB devices               |
+| `sudo lpinfo -v`                   | Lists available printer connections       |
+| `groups hinjooo`                   | Checks user group membership              |
+| `sudo usermod -aG lpadmin hinjooo` | Adds user to printer administration group |
+| `lpstat -p -d`                     | Checks printer status and default printer |
+| `lpstat -o`                        | Checks pending print jobs                 |
+
+## What I Learned
+
+1. Installing and configuring a Linux print server.
+2. Managing USB printer connections.
+3. Understanding CUPS printer administration.
+4. Configuring printer sharing.
+5. Managing Linux permissions and user groups.
+6. Using SSH tunneling for remote administration.
