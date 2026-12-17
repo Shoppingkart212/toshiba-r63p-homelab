@@ -83,19 +83,11 @@ toshiba-r63p-homelab/
 ├── README.md
 │
 ├── documentation/
-│   ├── installation/
-│   ├── networking/
-│   ├── troubleshooting/
-│   └── projects/
-│
+│   
 ├── hardware/
-│   └── hardware-inventory.md
 │
 └── images/
-    ├── hardware/
-    ├── installation/
-    ├── terminal/
-    └── projects/
+
 ```
 
 *The structure above is a suggested organization; adjust it to match your actual repository files.*
