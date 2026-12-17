@@ -90,8 +90,6 @@ toshiba-r63p-homelab/
 
 ```
 
-*The structure above is a suggested organization; adjust it to match your actual repository files.*
-
 ## Learning Progress
 
 This homelab is an ongoing learning project. Future improvements and experiments may include:
